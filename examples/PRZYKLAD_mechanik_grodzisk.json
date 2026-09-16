@@ -1,0 +1,86 @@
+{
+  "query": "mechanik",
+  "city": "Grodzisk Mazowiecki",
+  "source": "PRZYKLAD",
+  "_uwaga": "Dane wygenerowane na potrzeby demonstracji narzedzia. To NIE sa realne wizytowki.",
+  "businesses": [
+    {
+      "name": "Auto Serwis Kowalski (KLIENT)",
+      "category": "Warsztat samochodowy",
+      "rating": 4.3,
+      "reviews": 27,
+      "has_photos": false,
+      "has_posts": false,
+      "responds_to_reviews": false,
+      "website": false,
+      "phone": true,
+      "address": "ul. Warszawska 12, Grodzisk Mazowiecki",
+      "is_client": true
+    },
+    {
+      "name": "MotoExpert Grodzisk",
+      "category": "Warsztat samochodowy",
+      "rating": 4.8,
+      "reviews": 214,
+      "has_photos": true,
+      "has_posts": true,
+      "responds_to_reviews": true,
+      "website": true,
+      "phone": true,
+      "address": "ul. Kilinskiego 5, Grodzisk Mazowiecki",
+      "is_client": false
+    },
+    {
+      "name": "Serwis Opon i Mechanika Nowak",
+      "category": "Serwis samochodowy",
+      "rating": 4.7,
+      "reviews": 156,
+      "has_photos": true,
+      "has_posts": false,
+      "responds_to_reviews": true,
+      "website": true,
+      "phone": true,
+      "address": "ul. Traugutta 40, Grodzisk Mazowiecki",
+      "is_client": false
+    },
+    {
+      "name": "Car Fix Grodzisk",
+      "category": "Warsztat samochodowy",
+      "rating": 4.6,
+      "reviews": 98,
+      "has_photos": true,
+      "has_posts": true,
+      "responds_to_reviews": false,
+      "website": true,
+      "phone": true,
+      "address": "ul. Nadarzynska 18, Grodzisk Mazowiecki",
+      "is_client": false
+    },
+    {
+      "name": "Mechanika Pojazdowa Wisniewski",
+      "category": "Warsztat samochodowy",
+      "rating": 4.5,
+      "reviews": 61,
+      "has_photos": true,
+      "has_posts": false,
+      "responds_to_reviews": false,
+      "website": false,
+      "phone": true,
+      "address": "ul. Sienkiewicza 3, Grodzisk Mazowiecki",
+      "is_client": false
+    },
+    {
+      "name": "Blacharstwo Lakiernictwo Zielinski",
+      "category": "Warsztat blacharsko-lakierniczy",
+      "rating": 4.4,
+      "reviews": 45,
+      "has_photos": false,
+      "has_posts": false,
+      "responds_to_reviews": false,
+      "website": false,
+      "phone": true,
+      "address": "ul. Bairda 7, Grodzisk Mazowiecki",
+      "is_client": false
+    }
+  ]
+}
