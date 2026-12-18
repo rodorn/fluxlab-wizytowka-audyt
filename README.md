@@ -83,4 +83,4 @@ sa w `.gitignore` i nie trafiaja do repo. Jedyny commitowany PDF to
 
 ---
 
-FluxLab, automatyzacja procesow i wdrozenia AI dla malych firm. https://fluxlab.pl
+Wersja online: https://fluxlab.pl/pilnowanie-wizytowki-google. FluxLab, automatyzacja procesow i wdrozenia AI dla malych firm. https://fluxlab.pl
